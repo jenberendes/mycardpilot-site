@@ -129,6 +129,7 @@ function SiteNav() {
           {NAV_LINKS.map((l) => (
             <li key={l.href} className="nav-section"><a href={l.href}>{l.label}</a></li>
           ))}
+          <li className="nav-login"><a href="https://app.gitsuited.com/login">Log in</a></li>
           <li><a href="#join" onClick={close}><span className="btn btn-plum btn-sm">Join Waitlist</span></a></li>
           <li className="nav-menu-item">
             <button
@@ -149,6 +150,7 @@ function SiteNav() {
           {NAV_LINKS.map((l) => (
             <li key={l.href}><a href={l.href} onClick={close}>{l.label}</a></li>
           ))}
+          <li><a href="https://app.gitsuited.com/login">Log in</a></li>
         </ul>
       </div>
     </nav>
@@ -352,6 +354,7 @@ export default function Home() {
                   <li><a href="#how-it-works">How It Works</a></li>
                   <li><a href="#business">For Business</a></li>
                   <li><a href="#join">Join Waitlist</a></li>
+                  <li><a href="https://app.gitsuited.com/login">Log in</a></li>
                 </ul>
               </div>
               <div className="footer-col">

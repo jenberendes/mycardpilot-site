@@ -621,3 +621,9 @@ main.on-cream { background: var(--mist); }
 .mobile-menu a:hover { color: var(--green-deep); }
 @media (max-width: 640px) { .nav-menu-item { display: block; } }
 @media (min-width: 641px) { .mobile-menu { display: none !important; } }
+
+/* "Log in" link to the app (app.gitsuited.com), shown at every width. */
+.nav-links .nav-login a { font-weight: 600; color: var(--ink); }
+.nav-links .nav-login a:hover { color: var(--green-deep); }
+/* On phones the home page's "Log in" moves into the menu; the legal pages (no menu) keep it in the bar. */
+@media (max-width: 640px) { .nav-links:has(.nav-menu-item) .nav-login { display: none; } }

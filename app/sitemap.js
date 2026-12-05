@@ -1,5 +1,5 @@
 // The list of pages search engines should know about.
-const SITE = 'https://mycardpilot.com'
+const SITE = 'https://gitsuited.com'
 
 export default function sitemap() {
   return [

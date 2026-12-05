@@ -10,6 +10,7 @@ export default function LegalPage({ title, updated, children }) {
         <div className="container nav-inner">
           <a href="/" className="nav-logo"><SuitedLogo /></a>
           <ul className="nav-links">
+            <li className="nav-login"><a href="https://app.gitsuited.com/login">Log in</a></li>
             <li><a href="/#join"><span className="btn btn-plum btn-sm">Join Waitlist</span></a></li>
           </ul>
         </div>

@@ -37,7 +37,7 @@ export default function OpengraphImage() {
             The smartest way to use the cards you already have.
           </div>
         </div>
-        <div style={{ display: 'flex', fontSize: 26, color: '#0B6E4F' }}>mycardpilot.com</div>
+        <div style={{ display: 'flex', fontSize: 26, color: '#0B6E4F' }}>gitsuited.com</div>
       </div>
     ),
     size
