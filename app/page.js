@@ -315,44 +315,30 @@ export default function Home() {
           <h2 className="headline">The wrong card cost us more than money.</h2>
           <div className="founder-body">
             <p>
-              Four days. One airline. A baby, and no car seat, bassinet or bottles, because all of it
-              had flown home without us. The airline's answer was a $150 voucher.
+              Four days stranded with a baby, and our car seat and bassinet had flown home without us.
+              The airline offered a $150 voucher.
             </p>
             <p>
-              The card I'd used to book that business trip had no travel insurance, so everything came
-              out of our pocket: hotels, every meal, new clothes and a whole new set of baby essentials.
-              We even bought new flights home on a different airline, just to get back in four days
-              instead of five. Our baby's formula was sold out everywhere, so we had to switch brands
-              in the middle of it all.
+              The card I'd booked with had no travel insurance, so we paid for everything: hotels,
+              meals, clothes, baby gear and new flights home on another airline. A card already in my
+              wallet would have covered it all. I just didn't know which one to use.
             </p>
-            <p>
-              The worst part? A card already in my wallet would have covered all of it. I just didn't
-              know which one to use. And honestly, who does? Most of us have a handful of cards and no
-              idea which one is right for the purchase in front of us.
-            </p>
-            <p>
-              So I built GitSuited. It gives you one clear answer for every purchase, with no
-              spreadsheets and no points expertise required.
-            </p>
+            <p>So I built GitSuited: one clear answer for every purchase, no points expertise required.</p>
             <p>
               <strong>Then I put it to the test.</strong> For the past five months, I've let GitSuited
-              pick the card for every purchase. Here's what that earned me:
+              pick the card for every purchase:
             </p>
             <ul className="founder-wins">
-              <li><strong>350,000+ United miles</strong>, worth about $4,500</li>
-              <li><strong>Premier 1K</strong>, United's top published status</li>
+              <li><strong>350,000+ United miles</strong> and <strong>Premier 1K</strong>, United's top published status</li>
               <li><strong>340 upgrade points</strong>, enough for about 17 first-class upgrades</li>
-              <li><strong>11 United Club lounge visits</strong> and other card perks</li>
-              <li><strong>Hilton Diamond</strong>, Hilton's top status</li>
-              <li><strong>650,000 Hilton points</strong>, worth about $2,600</li>
+              <li><strong>Hilton Diamond</strong> and <strong>650,000 Hilton points</strong></li>
+              <li><strong>11 United Club lounge visits</strong></li>
             </ul>
-            <p><strong>That's more than $11,000 in travel value from cards I already had.</strong></p>
+            <p><strong>More than $11,000 in travel value from cards I already had.</strong></p>
             <p>
-              This spring, my family is flying to Hawaii in lie-flat first class on tickets paid with
-              miles, and all we're paying is the taxes. My parents are coming too, and we're using my
-              upgrade points to move them up to first class with us.
+              This spring, my family flies to Hawaii in lie-flat first class on miles, and my upgrade
+              points are moving my parents up to sit with us.
             </p>
-            <p>That's the difference the right card makes.</p>
             <p className="founder-sign">— Jen, founder</p>
             <p className="founder-fine">My personal results. Yours will depend on your cards and how much you spend.</p>
           </div>
