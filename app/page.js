@@ -312,39 +312,42 @@ export default function Home() {
       <section className="section on-cream">
         <div className="container founder">
           <div className="eyebrow">Why I built this</div>
-          <h2 className="headline">I learned the hard way.</h2>
+          <h2 className="headline">The wrong card cost us more than money.</h2>
           <div className="founder-body">
             <p>
-              An airline once left my family stranded for four days with our baby. Our luggage went
-              home without us, including the car seat, the bassinet and everything else our baby
-              needed. The airline's answer was a $150 voucher.
+              Four days. One airline. A baby, and no car seat, bassinet or bottles, because all of it
+              had flown home without us. The airline's answer was a $150 voucher.
             </p>
             <p>
-              I'd put that business trip on the wrong card. It had no travel insurance, so we paid for
-              everything else out of pocket. A different card already in my wallet would have covered it.
-              I just didn't know which one to use.
+              The card I'd used to book that business trip had no travel insurance, so everything else
+              came out of our pocket: hotels, meals and a whole new set of baby essentials.
             </p>
             <p>
-              I have more credit cards than I'd like to admit, and every "which card should I use" tool
-              assumed I wanted to become a points expert. I didn't. I just wanted the right answer. So I
-              built GitSuited to give it to me, and to you.
+              The worst part? A card already in my wallet would have covered all of it. I just didn't
+              know which one to use. And honestly, who does? Most of us have a handful of cards and no
+              idea which one is right for the purchase in front of us.
             </p>
             <p>
-              <strong>Then I started using it myself.</strong> In my first five months, putting every
-              purchase on the card GitSuited picked earned me:
+              So I built GitSuited. It gives you one clear answer for every purchase, with no
+              spreadsheets and no points expertise required.
+            </p>
+            <p>
+              <strong>Then I put it to the test.</strong> Since July, I've let GitSuited pick the card
+              for every purchase. In five months:
             </p>
             <ul className="founder-wins">
               <li><strong>350,000+ United miles</strong>, worth about $4,500</li>
-              <li><strong>Premier 1K</strong>, United's top published status, through January 2028</li>
-              <li><strong>340 upgrade points</strong>, enough for about 17 first-class upgrades, worth $3,400 or more</li>
-              <li><strong>11 United Club lounge visits</strong> and other card perks, worth about $1,250</li>
+              <li><strong>Premier 1K</strong>, United's top published status</li>
+              <li><strong>340 upgrade points</strong>, enough for about 17 first-class upgrades</li>
+              <li><strong>11 United Club lounge visits</strong> and other card perks</li>
             </ul>
-            <p><strong>That's more than $9,000 in travel value in five months.</strong></p>
+            <p><strong>That's more than $9,000 in travel value from cards I already had.</strong></p>
             <p>
-              Here's what that looks like in real life: this spring, my whole family and my parents are
-              flying to Hawaii in lie-flat first class. The tickets are paid for with miles GitSuited
-              helped me earn, and the upgrades use my upgrade points. All we pay is the taxes.
+              This spring, my family is flying to Hawaii in lie-flat first class on tickets paid with
+              miles, and all we're paying is the taxes. My parents are coming too, and we're using my
+              upgrade points to move them up to first class with us.
             </p>
+            <p>That's the difference the right card makes.</p>
             <p className="founder-sign">— Jen, founder</p>
             <p className="founder-fine">My personal results. Yours will depend on your cards and how much you spend.</p>
           </div>
