@@ -340,6 +340,11 @@ export default function Home() {
               <li><strong>11 United Club lounge visits</strong> and other card perks, worth about $1,250</li>
             </ul>
             <p><strong>That's more than $9,000 in travel value in five months.</strong></p>
+            <p>
+              Here's what that looks like in real life: this spring, my whole family and my parents are
+              flying to Hawaii in lie-flat first class. The tickets are paid for with miles GitSuited
+              helped me earn, and the upgrades use my upgrade points. All we pay is the taxes.
+            </p>
             <p className="founder-sign">— Jen, founder</p>
             <p className="founder-fine">My personal results. Yours will depend on your cards and how much you spend.</p>
           </div>
