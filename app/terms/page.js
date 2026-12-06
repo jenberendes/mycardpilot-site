@@ -11,8 +11,8 @@ export default function Terms() {
   return (
     <LegalPage title="Terms of Use" updated="December 5, 2026">
       <p>
-        These terms cover your use of this website (gitsuited.com) and the {BRAND} app at
-        app.gitsuited.com. By using either one, creating an account or joining the waitlist, you
+        {BRAND} is operated by GitSuited LLC ("we" or "us"). These terms cover your use of this
+        website (gitsuited.com) and the {BRAND} app at app.gitsuited.com. By using either one, creating an account or joining the waitlist, you
         agree to them.
       </p>
 

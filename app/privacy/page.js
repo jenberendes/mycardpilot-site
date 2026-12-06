@@ -11,8 +11,9 @@ export default function Privacy() {
   return (
     <LegalPage title="Privacy Policy" updated="December 5, 2026">
       <p>
-        This policy explains what {BRAND} collects, why, and what we do with it. It covers this
-        website (gitsuited.com) and the {BRAND} app at app.gitsuited.com.
+        {BRAND} is operated by GitSuited LLC ("we" or "us"). This policy explains what we collect,
+        why, and what we do with it. It covers this website (gitsuited.com) and the {BRAND} app at
+        app.gitsuited.com.
       </p>
 
       <h2>The short version</h2>
