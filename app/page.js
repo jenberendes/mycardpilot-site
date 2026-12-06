@@ -335,8 +335,8 @@ export default function Home() {
               spreadsheets and no points expertise required.
             </p>
             <p>
-              <strong>Then I put it to the test.</strong> Since July, I've let GitSuited pick the card
-              for every purchase. In five months:
+              <strong>Then I put it to the test.</strong> For the past five months, I've let GitSuited
+              pick the card for every purchase. Here's what that earned me:
             </p>
             <ul className="founder-wins">
               <li><strong>350,000+ United miles</strong>, worth about $4,500</li>
