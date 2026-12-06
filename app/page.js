@@ -343,8 +343,10 @@ export default function Home() {
               <li><strong>Premier 1K</strong>, United's top published status</li>
               <li><strong>340 upgrade points</strong>, enough for about 17 first-class upgrades</li>
               <li><strong>11 United Club lounge visits</strong> and other card perks</li>
+              <li><strong>Hilton Diamond</strong>, Hilton's top status</li>
+              <li><strong>650,000 Hilton points</strong>, worth about $2,600</li>
             </ul>
-            <p><strong>That's more than $9,000 in travel value from cards I already had.</strong></p>
+            <p><strong>That's more than $11,000 in travel value from cards I already had.</strong></p>
             <p>
               This spring, my family is flying to Hawaii in lie-flat first class on tickets paid with
               miles, and all we're paying is the taxes. My parents are coming too, and we're using my
