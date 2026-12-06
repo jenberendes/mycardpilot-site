@@ -1,7 +1,7 @@
 /* Shared layout for the Privacy Policy and Terms pages. */
 import { SuitedLogo } from './logo'
 export const BRAND = 'GitSuited'
-export const CONTACT_EMAIL = 'hello@mycardpilot.com'
+export const CONTACT_EMAIL = 'hello@gitsuited.com'
 
 export default function LegalPage({ title, updated, children }) {
   return (

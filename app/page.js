@@ -360,7 +360,7 @@ export default function Home() {
               <div className="footer-col">
                 <h4>Company</h4>
                 <ul>
-                  <li><a href="mailto:hello@mycardpilot.com">Contact</a></li>
+                  <li><a href="mailto:hello@gitsuited.com">Contact</a></li>
                   <li><a href="/privacy">Privacy Policy</a></li>
                   <li><a href="/terms">Terms</a></li>
                 </ul>
