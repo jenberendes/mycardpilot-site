@@ -178,7 +178,7 @@ export default function Home() {
             <h1 className="headline headline--hero">Always know<br /><span className="headline-accent">which card to use.</span></h1>
             <p className="subhead">
               You've got a few cards. Most of the time you just grab one and hope. GitSuited tells
-              you the right one for every purchase — so you stop leaving rewards behind without
+              you the right one for every purchase, so you stop leaving rewards behind without
               thinking about it.
             </p>
             <div className="hero-form-wrap">

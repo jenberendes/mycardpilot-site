@@ -3,7 +3,7 @@ import './globals.css'
 export const metadata = {
   metadataBase: new URL('https://gitsuited.com'),
   title: 'GitSuited — Always know which card to use',
-  description: 'You\'ve got a few cards. GitSuited tells you the right one for every purchase — so you stop leaving rewards behind without thinking about it.',
+  description: 'You\'ve got a few cards. GitSuited tells you the right one for every purchase, so you stop leaving rewards behind without thinking about it.',
   openGraph: {
     title: 'GitSuited — Always know which card to use',
     description: 'The smartest way to use the cards you already have.',
