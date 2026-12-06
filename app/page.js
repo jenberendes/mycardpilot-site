@@ -319,8 +319,11 @@ export default function Home() {
               had flown home without us. The airline's answer was a $150 voucher.
             </p>
             <p>
-              The card I'd used to book that business trip had no travel insurance, so everything else
-              came out of our pocket: hotels, meals and a whole new set of baby essentials.
+              The card I'd used to book that business trip had no travel insurance, so everything came
+              out of our pocket: hotels, every meal, new clothes and a whole new set of baby essentials.
+              We even bought new flights home on a different airline, just to get back in four days
+              instead of five. Our baby's formula was sold out everywhere, so we had to switch brands
+              in the middle of it all.
             </p>
             <p>
               The worst part? A card already in my wallet would have covered all of it. I just didn't
