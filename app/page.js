@@ -203,11 +203,11 @@ export default function Home() {
       <div className="stats on-cream">
         <div className="container stats-inner">
           <div>
-            <div className="stat-num tnum">100+</div>
+            <div className="stat-num tnum">290+</div>
             <div className="stat-label">cards in our database</div>
           </div>
           <div>
-            <div className="stat-num tnum">1 min</div>
+            <div className="stat-num tnum">Minutes</div>
             <div className="stat-label">to your first recommendation</div>
           </div>
         </div>
@@ -231,7 +231,7 @@ export default function Home() {
               { g: glyph.compare, title: 'Compare cards honestly', desc: 'Put up to four cards side by side on rewards, perks, fees, and real net value, not just headline multipliers.' },
               { g: glyph.points, title: 'Points, without the spreadsheet', desc: 'Track points across programs and see the best way to use them, starting from where you actually want to go.' },
               { g: glyph.status, title: 'Status, if you want it', desc: 'Set an airline or hotel goal and GitSuited routes the right spend toward it. Ignore it entirely if you don\'t care.' },
-              { g: glyph.window, title: 'Never miss a 0% window', desc: 'GitSuited tracks intro-APR end dates and warns you at 90, 60, and 30 days.' },
+              { g: glyph.window, title: 'Never miss a 0% window', desc: 'Add the date you opened a card and GitSuited warns you in the app as its 0% intro APR gets close to ending.' },
             ].map((f, i) => (
               <div className="feature" key={i}>
                 <div className="feature-glyph">{f.g}</div>
@@ -284,7 +284,7 @@ export default function Home() {
               <li>Get recommendations filtered by entity</li>
               <li>Route large general spend toward status goals</li>
               <li>Manage multiple cardholders</li>
-              <li>Upload statements from multiple accounts</li>
+              <li>Upload statements for each card or account</li>
             </ul>
           </div>
 
