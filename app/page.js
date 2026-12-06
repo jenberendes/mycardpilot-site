@@ -183,7 +183,7 @@ export default function Home() {
             </p>
             <div className="hero-form-wrap">
               <WaitlistForm surface="dark" />
-              <p className="hero-micro">Free to join · No credit card required · Built in Nebraska</p>
+              <p className="hero-micro">Free to join · No credit card required</p>
             </div>
           </div>
 
@@ -220,7 +220,7 @@ export default function Home() {
             <div className="eyebrow">Features</div>
             <h2 className="headline">Everything you need,<br />none of the homework.</h2>
             <p className="subhead">
-              GitSuited does the optimizing a points obsessive would — so you never have to become one.
+              GitSuited does the optimizing a points obsessive would, so you never have to become one.
             </p>
           </div>
 
@@ -228,7 +228,7 @@ export default function Home() {
             {[
               { g: glyph.card, title: 'The right card, instantly', desc: 'Tell us the category and amount. GitSuited names the card that earns most, and explains why in plain English.' },
               { g: glyph.statement, title: 'See what you actually earned', desc: 'Upload a statement (CSV or PDF). GitSuited sorts every purchase and shows what you earned and what you left behind.' },
-              { g: glyph.compare, title: 'Compare cards honestly', desc: 'Put up to four cards side by side on rewards, perks, fees, and real net value — not just headline multipliers.' },
+              { g: glyph.compare, title: 'Compare cards honestly', desc: 'Put up to four cards side by side on rewards, perks, fees, and real net value, not just headline multipliers.' },
               { g: glyph.points, title: 'Points, without the spreadsheet', desc: 'Track points across programs and see the best way to use them, starting from where you actually want to go.' },
               { g: glyph.status, title: 'Status, if you want it', desc: 'Set an airline or hotel goal and GitSuited routes the right spend toward it. Ignore it entirely if you don\'t care.' },
               { g: glyph.window, title: 'Never miss a 0% window', desc: 'GitSuited tracks intro-APR end dates and warns you at 90, 60, and 30 days.' },
@@ -275,8 +275,8 @@ export default function Home() {
           <div>
             <div className="eyebrow">For business owners</div>
             <h2 className="headline" style={{ marginTop: 18 }}>Built for the way<br />businesses actually spend.</h2>
-            <p className="subhead" style={{ marginTop: 20, color: 'var(--cream-dim)' }}>
-              Cards across multiple entities and employees is a mess to track. GitSuited keeps it in one place.
+            <p className="subhead" style={{ marginTop: 20 }}>
+              Cards across multiple entities and employees are a mess to track. GitSuited keeps it in one place.
             </p>
             <ul className="business-list">
               <li>Assign each card to an entity</li>
@@ -312,18 +312,36 @@ export default function Home() {
       <section className="section on-cream">
         <div className="container founder">
           <div className="eyebrow">Why I built this</div>
-          <h2 className="headline">I got tired of guessing.</h2>
+          <h2 className="headline">I learned the hard way.</h2>
           <div className="founder-body">
             <p>
-              I have more credit cards than I'd like to admit, and for years I just used the same
-              one for everything — losing rewards I'd technically already earned, on purchases I was
-              making anyway.
+              An airline once left my family stranded for four days with our baby. Our luggage went
+              home without us, including the car seat, the bassinet and everything else our baby
+              needed. The airline's answer was a $150 voucher.
             </p>
             <p>
-              Every "which card should I use" tool assumed I wanted to become a points expert. I
-              didn't. I just wanted the right answer. So I built GitSuited to give it to me — and to you.
+              I'd put that business trip on the wrong card. It had no travel insurance, so we paid for
+              everything else out of pocket. A different card already in my wallet would have covered it.
+              I just didn't know which one to use.
             </p>
+            <p>
+              I have more credit cards than I'd like to admit, and every "which card should I use" tool
+              assumed I wanted to become a points expert. I didn't. I just wanted the right answer. So I
+              built GitSuited to give it to me, and to you.
+            </p>
+            <p>
+              <strong>Then I started using it myself.</strong> In my first five months, putting every
+              purchase on the card GitSuited picked earned me:
+            </p>
+            <ul className="founder-wins">
+              <li><strong>350,000+ United miles</strong>, worth about $4,500</li>
+              <li><strong>Premier 1K</strong>, United's top published status, through January 2028</li>
+              <li><strong>340 upgrade points</strong>, enough for about 17 first-class upgrades, worth $3,400 or more</li>
+              <li><strong>11 United Club lounge visits</strong> and other card perks, worth about $1,250</li>
+            </ul>
+            <p><strong>That's more than $9,000 in travel value in five months.</strong></p>
             <p className="founder-sign">— Jen, founder</p>
+            <p className="founder-fine">My personal results. Yours will depend on your cards and how much you spend.</p>
           </div>
         </div>
       </section>
@@ -344,7 +362,7 @@ export default function Home() {
           <div className="footer-top">
             <div className="footer-brand">
               <div className="nav-logo"><SuitedLogo /></div>
-              <p>The smartest way to use the cards you already have. Built in Nebraska.</p>
+              <p>The smartest way to use the cards you already have.</p>
             </div>
             <div className="footer-links">
               <div className="footer-col">

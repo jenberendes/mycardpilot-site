@@ -441,6 +441,9 @@ nav {
 .founder-body { font-family: var(--sans); font-size: clamp(16px, 1.7vw, 18px); line-height: 1.62; color: var(--ink-65); }
 .founder-body p { margin-bottom: 18px; }
 .founder-sign { font-weight: 600; color: var(--ink); }
+.founder-body strong { color: var(--ink); font-weight: 600; }
+.founder-wins { margin: -4px 0 18px; padding-left: 1.2em; display: grid; gap: 6px; }
+.founder-fine { font-size: 13px; color: var(--ink-55); margin-top: -6px; }
 
 /* ── FINAL CTA ── (tinted panel on mist) */
 .final-cta { text-align: center; }
