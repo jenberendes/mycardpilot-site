@@ -2,6 +2,7 @@
 import { useEffect, useState } from 'react'
 import './globals.css'
 import { SuitedLogo, SuitedMark } from './logo'
+import SiteFooter from './site-footer'
 
 function WaitlistForm({ surface = 'light' }) {
   const [email, setEmail] = useState('')
@@ -108,6 +109,7 @@ const NAV_LINKS = [
   { href: '#features', label: 'Features' },
   { href: '#how-it-works', label: 'How It Works' },
   { href: '#business', label: 'For Business' },
+  { href: '/blog', label: 'Blog' },
 ]
 
 function SiteNav() {
@@ -155,13 +157,6 @@ function SiteNav() {
       </div>
     </nav>
   )
-}
-
-/* Footer year: shows the build year at first, then the visitor's current year. */
-function CurrentYear() {
-  const [year, setYear] = useState(2026)
-  useEffect(() => { setYear(new Date().getFullYear()) }, [])
-  return year
 }
 
 export default function Home() {
@@ -356,40 +351,7 @@ export default function Home() {
       </section>
 
       {/* ── FOOTER ── */}
-      <footer>
-        <div className="container">
-          <div className="footer-top">
-            <div className="footer-brand">
-              <div className="nav-logo"><SuitedLogo /></div>
-              <p>The smartest way to use the cards you already have.</p>
-            </div>
-            <div className="footer-links">
-              <div className="footer-col">
-                <h4>Product</h4>
-                <ul>
-                  <li><a href="#features">Features</a></li>
-                  <li><a href="#how-it-works">How It Works</a></li>
-                  <li><a href="#business">For Business</a></li>
-                  <li><a href="#join">Join Waitlist</a></li>
-                  <li><a href="https://app.gitsuited.com/login">Log in</a></li>
-                </ul>
-              </div>
-              <div className="footer-col">
-                <h4>Company</h4>
-                <ul>
-                  <li><a href="mailto:hello@gitsuited.com">Contact</a></li>
-                  <li><a href="/privacy">Privacy Policy</a></li>
-                  <li><a href="/terms">Terms</a></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-          <div className="footer-bottom">
-            <p>© <CurrentYear /> GitSuited LLC · Omaha, Nebraska · Not affiliated with any card issuer.</p>
-            <p>Always read card terms before applying.</p>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter base="" />
     </>
   )
 }
